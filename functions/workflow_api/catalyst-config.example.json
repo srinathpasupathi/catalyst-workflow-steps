@@ -1,0 +1,14 @@
+{
+  "deployment": {
+    "name": "workflow_api",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "HR_KEY_HASH": "replace-with-the-hash-from-npm-run-new-keys",
+      "APPROVAL_SECRET": "replace-with-the-secret-from-npm-run-new-keys",
+      "JOB_POOL": "background_tasks",
+      "SHOW_DEMO_SYSTEMS": "yes"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

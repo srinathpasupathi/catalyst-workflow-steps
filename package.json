@@ -1,0 +1,12 @@
+{
+  "name": "catalyst-workflow-steps",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/workflow_api && npm ci --prefix functions/workflow_worker",
+    "sync": "node scripts/sync.js",
+    "new-keys": "node scripts/new-keys.js",
+    "test": "node --test --test-timeout=30000 test/*.test.js"
+  }
+}

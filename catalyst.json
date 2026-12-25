@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "source": "functions",
+    "targets": ["workflow_api", "workflow_worker"],
+    "ignore": []
+  }
+}

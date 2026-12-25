@@ -1,0 +1,13 @@
+{
+  "deployment": {
+    "name": "workflow_worker",
+    "stack": "node24",
+    "type": "job",
+    "env_variables": {
+      "APP_URL": "https://replace-with-the-url-of-workflow_api",
+      "APPROVAL_SECRET": "replace-with-the-same-secret-as-in-workflow_api",
+      "JOB_POOL": "background_tasks"
+    }
+  },
+  "execution": { "main": "index.js" }
+}
