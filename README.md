@@ -90,7 +90,7 @@ You need a Catalyst project, Node 24 and the Catalyst CLI (`npm install -g zcata
 
 2. In the console, open Job Scheduling and create a [job pool](https://docs.catalyst.zoho.com/en/job-scheduling/help/implementation/create-jobpool/) of type Function with the name `background_tasks`, or use a function pool you already have and put its name into `JOB_POOL`. Its memory [must be higher](https://docs.catalyst.zoho.com/en/job-scheduling/help/jobpool/key-concepts/) than the memory of `workflow_worker`.
 
-3. Link the folder to your project. Keep the existing `catalyst.json` if it asks.
+3. Link the folder to your project. Check afterwards that the content of `catalyst.json` is unchanged. The project ID is in the [General settings](https://docs.catalyst.zoho.com/en/getting-started/set-up-a-catalyst-project/general-settings/) of your project, and the org ID is part of the [console URL](https://docs.catalyst.zoho.com/en/getting-started/catalyst-organizations/).
 
    ```sh
    catalyst init --org YOUR_ORG_ID -p YOUR_PROJECT_ID -ni
